@@ -2,7 +2,7 @@
 
 An Excel dashboard that tracks call volume, answer rate, abandonment and handle time across regions, channels, queues and business units.
 
-![Dashboard](images/01-dashboard.png)
+![Dashboard](images/Dialer_Operations_&_MIS_IMG.png)
 
 ## Problem
 
